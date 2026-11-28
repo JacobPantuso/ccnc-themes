@@ -1,0 +1,32 @@
+{
+  "id": "shrek",
+  "name": "Shrek",
+  "author": "Jacob Pantuso",
+  "github": "JacobPantuso",
+  "version": "1.0",
+  "description": "Far Far Away swamp: ogre greens, with Shrek and friends on the cards.",
+  "brands": [
+    "hyundai",
+    "kia"
+  ],
+  "light": false,
+  "colors": {
+    "background": [
+      "#0B1408",
+      "#16260E",
+      "#1F3312",
+      "#0A1206"
+    ],
+    "glow1": "#5A8DC63F",
+    "glow2": "#3A6B8E23",
+    "shade": "#8C050A03",
+    "card": "#663A4F22",
+    "subtext": "#B9C9A0",
+    "accent": "#8DC63F"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": null,
+  "shutdown_video": null,
+  "cards": "cards"
+}
