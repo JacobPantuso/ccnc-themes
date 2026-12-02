@@ -1,0 +1,19 @@
+# Keep LF line endings on every platform. The install scripts run under sh on the head unit,
+# and a CRLF checkout (Git for Windows' default) makes them fail with "preinstall rc=1".
+* text=auto eol=lf
+
+*.sh             text eol=lf
+*.py             text eol=lf
+*.in             text eol=lf
+*.json           text eol=lf
+*.md             text eol=lf
+*.txt            text eol=lf
+*.yml            text eol=lf
+NEMESIS.data     text eol=lf
+PACK_ID          text eol=lf
+
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.mp4  binary
+*.zip  binary
