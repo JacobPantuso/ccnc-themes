@@ -2,7 +2,7 @@
 
     python3 -I tools/store/mkstore.py [pack-id ...]   (default: every pack in packs/; build them first with tools/mktheme.sh)
 
-Signing key: $CCNC_STORE_KEY, default ~/Documents/GEN5W/keys/ccnc-themes-store.pem (never commit it).
+Signing key: $CCNC_STORE_KEY, default keys/ccnc-themes-store.pem next to this repository (never commit it).
 Output in store-out/, ready to upload as the assets of one GitHub release (ccNC Home reads
 https://github.com/<owner>/<repo>/releases/latest/download/themes.json and resolves the other names against it):
   themes.json       {"format": 1, "generated": ..., "themes": [{id, name, author, version, description, brands, light,
@@ -15,7 +15,7 @@ https://github.com/<owner>/<repo>/releases/latest/download/themes.json and resol
 import base64, datetime, hashlib, json, os, shutil, subprocess, sys
 
 KIT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # repo root
-KEY = os.environ.get('CCNC_STORE_KEY', os.path.expanduser('~/Documents/GEN5W/keys/ccnc-themes-store.pem'))
+KEY = os.environ.get('CCNC_STORE_KEY', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'keys', 'ccnc-themes-store.pem'))
 OUT = os.path.join(KIT, 'store-out')
 
 

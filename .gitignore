@@ -4,3 +4,11 @@ __pycache__/
 *.pyc
 .DS_Store
 *.pem
+
+# never published: AI assistant notes and settings, keys
+CLAUDE.md
+**/CLAUDE.md
+.claude/
+*.keystore
+*.jks
+*.pem
