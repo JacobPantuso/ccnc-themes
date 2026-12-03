@@ -37,7 +37,8 @@ packs/my-theme/
   "wallpaper": "wallpaper.jpg",
   "icons": "icons",
   "boot_video": null,
-  "shutdown_video": null
+  "shutdown_video": null,
+  "font": null
 }
 ```
 
@@ -62,8 +63,38 @@ packs/my-theme/
 | `wallpaper` | no | 1920 x 720 JPEG, max 2 MB |
 | `icons` | no | Folder of 90 x 90 PNGs named from [`tools/icon-names.txt`](../tools/icon-names.txt); leave any out to keep ccNC's |
 | `boot_video`, `shutdown_video` | no | `.mp4`, H.264 baseline, 1920 x 720, max 30 MB, or `null` |
+| `font` | no | A font owners can choose in Setup (Screen Theme → Font), or `null`. See [Fonts](#fonts) |
 
 Colours are `#rrggbb` or `#aarrggbb` (alpha first).
+
+## Fonts
+
+A theme can bring its own font. It doesn't switch on with the theme: owners choose it in Setup → Screen Theme → Font,
+after a warning that fonts sized differently from ccNC's can make some screens look off.
+
+```json
+"font": {
+  "name": "Inter",
+  "license": "OFL-1.1",
+  "license_file": "fonts/OFL.txt",
+  "regular": "fonts/Inter-Regular.ttf",
+  "semibold": "fonts/Inter-SemiBold.ttf",
+  "bold": "fonts/Inter-Bold.ttf",
+  "numeric": "fonts/Inter-Tabular.ttf",
+  "numeric_semibold": "fonts/Inter-Tabular-SemiBold.ttf"
+}
+```
+
+- Files go in a `fonts/` folder: `.ttf` or `.otf`, max 4 MB each. Only `regular` is required; missing weights fall back
+  (semibold ↔ bold → regular, numeric → regular, numeric semibold → semibold).
+- `numeric` is used for the clock and values that change: use tabular (same-width) digits so they don't shift.
+- ccNC is laid out for its own font. Keep letter height, width and line height close to it; Setup measures the font
+  and tells owners when it's noticeably taller, smaller, wider, narrower or has uneven digits.
+- **Licence:** the font is bundled, so its licence must allow redistributing the font file. `license` names it (SIL OFL
+  `OFL-1.1` and `Apache-2.0` cover most Google Fonts) and `license_file` is its full text in `fonts/`, as `.txt`. Both are
+  required. No commercial or "personal use only" fonts, and none taken from a car, phone or operating system. If the look
+  needs one, pick a similar open font or leave `font` out.
+- The font keeps its own licence; CC BY 4.0 covers only your own work in the theme.
 
 ## Design tips
 

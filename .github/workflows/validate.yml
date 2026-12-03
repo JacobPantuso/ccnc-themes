@@ -26,7 +26,8 @@ jobs:
             jid=$(python3 -I -c "import json,sys; print(json.load(open(sys.argv[1]))['id'])" "$p/theme.json" 2>/dev/null)
             if [ "$jid" != "$id" ]; then echo "ERROR: folder $id but theme.json id is '$jid'"; fail=1; fi
           done
-          bad=$(find packs -mindepth 2 -type f ! -name theme.json ! -name '*.jpg' ! -name '*.jpeg' ! -name '*.png' ! -name '*.mp4')
+          bad=$(find packs -mindepth 2 -type f ! -name theme.json ! -name '*.jpg' ! -name '*.jpeg' ! -name '*.png' ! -name '*.mp4' \
+                ! -path 'packs/*/fonts/*.ttf' ! -path 'packs/*/fonts/*.otf' ! -path 'packs/*/fonts/*.txt')
           if [ -n "$bad" ]; then echo "ERROR: only theme files are allowed in packs/:"; echo "$bad"; fail=1; fi
           exit $fail
       - name: Build the packs

@@ -30,6 +30,10 @@ def png_size(p):
     if h[:8] != b'\x89PNG\r\n\x1a\n': return None
     return struct.unpack('>II', h[16:24])
 
+FONT_KEYS = ('regular', 'semibold', 'bold', 'numeric', 'numeric_semibold')
+# Font licences that allow redistribution (SPDX names); anything else needs a person to read the licence.
+FONT_LICENSES = ('OFL-1.1', 'OFL-1.0', 'Apache-2.0', 'MIT', 'CC0-1.0', 'Ubuntu-font-1.0', 'Bitstream-Vera')
+
 def main(d):
     j = os.path.join(d, 'theme.json')
     if not os.path.isfile(j): err('theme.json missing'); return
@@ -85,6 +89,38 @@ def main(d):
             if not os.path.isfile(p) or not v.lower().endswith('.mp4'): err('%s %s missing or not .mp4' % (k, v))
             elif os.path.getsize(p) > 30 * 1024 * 1024: err('%s is over 30 MB' % k)
             else: total += os.path.getsize(p)
+    f = t.get('font')
+    if f is not None:
+        if not isinstance(f, dict) or not f.get('regular'): err('font must be an object with at least "regular"')
+        else:
+            if not isinstance(f.get('name', ''), str) or len(f.get('name', '')) > 32: err('font.name must be text, max 32 characters')
+            for k, v in f.items():
+                if k in ('name', 'license', 'license_file'): continue
+                if k not in FONT_KEYS: err('font.%s: not a font weight (%s)' % (k, ', '.join(FONT_KEYS))); continue
+                if not isinstance(v, str) or not re.match(r'^fonts/[A-Za-z0-9_.-]{1,60}\.(ttf|otf)$', v):
+                    err('font.%s must be fonts/<name>.ttf or .otf (got %r)' % (k, v)); continue
+                p = os.path.join(d, v)
+                if not os.path.isfile(p): err('font.%s: %s missing' % (k, v)); continue
+                head = open(p, 'rb').read(4)
+                if head not in (b'\x00\x01\x00\x00', b'OTTO', b'true'): err('font.%s: %s is not a TrueType/OpenType font' % (k, v))
+                if os.path.getsize(p) > 4 * 1024 * 1024: err('font.%s is over 4 MB' % k)
+                total += os.path.getsize(p)
+            # A font keeps its own licence, and it has to allow sharing the font file: name it and include its text.
+            lic, lf = f.get('license'), f.get('license_file')
+            if not isinstance(lic, str) or not lic.strip() or len(lic) > 40:
+                err('font.license is required: the font\'s licence, e.g. "OFL-1.1" (it must allow redistribution)')
+            elif lic not in FONT_LICENSES:
+                warn('font.license %r is not one of %s: a reviewer has to check that it allows redistribution' % (lic, ', '.join(FONT_LICENSES)))
+            if not isinstance(lf, str) or not re.match(r'^fonts/[A-Za-z0-9_.-]{1,60}\.txt$', lf):
+                err('font.license_file is required: the licence text as fonts/<name>.txt (got %r)' % (lf,))
+            else:
+                p = os.path.join(d, lf)
+                if not os.path.isfile(p): err('font.license_file: %s missing' % lf)
+                elif not 100 <= os.path.getsize(p) <= 200 * 1024: err('font.license_file: %s must be the full licence text (100 bytes to 200 KB)' % lf)
+            for k in ('semibold', 'bold', 'numeric'):
+                if k not in f: warn('font has no %s: ccNC uses %s instead' % (k, 'regular' if k == 'numeric' else 'the closest weight'))
+            warn('custom font: owners are warned that fonts sized differently from ccNC\'s may make some screens look off; '
+                 'keep letter height, width and line height close to ccNC\'s, and use tabular (same-width) digits for numeric')
     if total > 60 * 1024 * 1024: err('pack is over 60 MB')
 
 if __name__ == '__main__':

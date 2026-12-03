@@ -25,6 +25,10 @@ if t.get('icons') and os.path.isdir(os.path.join(src, t['icons'])):
     os.makedirs(os.path.join(dst, t['icons']))
     for f in os.listdir(os.path.join(src, t['icons'])):
         if f.endswith('.png'): shutil.copy(os.path.join(src, t['icons'], f), os.path.join(dst, t['icons'], f))
+for k, v in sorted((t.get('font') or {}).items()):
+    if k != 'name' and isinstance(v, str) and v.startswith('fonts/'):
+        os.makedirs(os.path.join(dst, 'fonts'), exist_ok=True)
+        shutil.copy(os.path.join(src, v), os.path.join(dst, v))
 PY
 printf '%s' "$ID" > "$N/files/PACK_ID"
 zipdir() { (cd "$1" && find . -type f -exec touch -t 202601010000 {} + && find . -type f | sed 's#^\./##' | sort | zip -q -X -D "$2" -@); }
