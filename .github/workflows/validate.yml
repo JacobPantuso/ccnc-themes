@@ -36,3 +36,25 @@ jobs:
         with:
           name: built-packs
           path: dist/
+
+  # The Windows builder (tools/mktheme.bat): the packages must come out without CRLF, which the head unit can't run.
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build one pack with mktheme.bat
+        shell: cmd
+        run: tools\mktheme.bat packs\deep-ocean
+      - name: No CRLF in the package
+        shell: python
+        run: |
+          import glob, zipfile
+          p = glob.glob('dist/*-package.zip')
+          assert p, 'no package was built'
+          z = zipfile.ZipFile(p[0])
+          bad = [n for n in z.namelist() if n.endswith(('.sh', '.json', 'NEMESIS.data', 'PACK_ID')) and b'\r' in z.read(n)]
+          assert not bad, bad
+          print('ok:', len(z.namelist()), 'files')

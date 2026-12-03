@@ -13,7 +13,7 @@ Thanks for making a theme! Accepted themes appear in every car's Theme Store, cr
 4. **Add artwork:** a 1920 x 720 `wallpaper.jpg`, and optionally icons, a `preview.png`,
    a startup video and a font.
 5. **Validate:** `python3 -I tools/validate.py packs/<your-theme-id>` must print `OK`.
-6. **Try it (optional):** `tools/mktheme.sh packs/<your-theme-id>` builds a zip you can install from a USB stick.
+6. **Try it (optional):** `tools/mktheme.sh packs/<your-theme-id>` builds a zip you can install from a USB stick. On Windows, drag your theme's folder onto `tools\mktheme.bat` (needs Python 3).
 7. **Open a pull request.** An automatic check validates every pack.
 
 Accepted themes go out in the next store release.

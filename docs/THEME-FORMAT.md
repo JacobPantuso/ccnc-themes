@@ -108,4 +108,5 @@ after a warning that fonts sized differently from ccNC's can make some screens l
 |---|---|
 | `python3 -I tools/validate.py packs/<id>` | Checks every rule above; must print `OK` |
 | `tools/mktheme.sh packs/<id>` | Builds the NEMESIS zips (store and USB) into `dist/` |
+| `tools\mktheme.bat packs\<id>` | The same on Windows (needs Python 3), or drag the theme's folder onto it |
 | `python3 -I tools/catalog.py` | Regenerates the README gallery and `docs/CATALOG.md` |
