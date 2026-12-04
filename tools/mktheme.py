@@ -79,6 +79,11 @@ def main():
     print(base + '-package.zip')
     print(base + '.zip')
 
+    mkpreview = os.path.join(TOOLS, 'mkpreview.py')
+    if os.path.isfile(mkpreview):
+        if subprocess.call([sys.executable, '-I', '-X', 'utf8', mkpreview, pack]):
+            print('Note: preview.png could not be generated on this system.', file=sys.stderr)
+
 
 if __name__ == '__main__':
     main()
