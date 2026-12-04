@@ -2,7 +2,7 @@
 """Generates 1920x720 preview.png images for ccNC theme packs. Windows, macOS and Linux; Python 3.8 or newer.
 
     python tools/mkpreview.py packs/<id> [packs/<id2> ...]
-    python tools/mkpreview.py --all [--skip-existing]
+    python tools/mkpreview.py --all [--skip-existing | -y]
 
 Uses rsvg-convert or headless Edge/Chrome/Chromium. Leaves no temporary SVG/HTML files behind.
 """
@@ -10,6 +10,7 @@ import argparse, base64, html, json, mimetypes, os, pathlib, shutil, subprocess,
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 PACKS_DIR = os.path.join(os.path.dirname(TOOLS), 'packs')
+DEFAULT_ICONS_DIR = os.path.join(TOOLS, 'default-icons')
 
 PREVIEW_CARDS = (
     ('Phone', 'phone.png'),
@@ -123,11 +124,13 @@ def build_preview_svg(pack, t):
                 )
                 bg_el += '<rect width="1920" height="720" fill="url(#g%d)"/>' % idx
 
-    icons_dir = os.path.join(pack, t.get('icons') or 'icons')
+    icons_dir = os.path.join(pack, t['icons']) if t.get('icons') else None
     cards = []
     for idx, (label, fname) in enumerate(PREVIEW_CARDS):
         x, y = 120 + idx * 208, 330
-        icon_uri = data_uri(os.path.join(icons_dir, fname))
+        icon_uri = data_uri(os.path.join(icons_dir, fname)) if icons_dir else None
+        if not icon_uri:
+            icon_uri = data_uri(os.path.join(DEFAULT_ICONS_DIR, fname))
         icon_el = (
             '<image href="%s" xlink:href="%s" x="%d" y="%d" width="118" height="118" '
             'style="image-rendering:high-quality" preserveAspectRatio="xMidYMid meet"/>'
@@ -244,10 +247,13 @@ def main():
             if args.skip_existing:
                 continue
             if not args.yes:
-                if not sys.stdin.isatty():
-                    continue
                 label = os.path.basename(pack) + '/preview.png'
-                ans = input('%s already exists. Overwrite? [y/N]: ' % label).strip().lower()
+                try:
+                    print('%s already exists. Overwrite? [y/N]: ' % label, end='', flush=True)
+                    ans = input().strip().lower()
+                except EOFError:
+                    print('skipping %s (non-interactive; pass -y to overwrite)' % label, file=sys.stderr)
+                    continue
                 if ans not in ('y', 'yes'):
                     continue
 
