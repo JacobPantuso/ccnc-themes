@@ -1,0 +1,31 @@
+{
+  "id": "jr-avengers-night",
+  "name": "Avengers Night",
+  "author": "Jr_pixs",
+  "version": "1.0.1",
+  "description": "Six superhero portrait cards, coordinated menus and a silent start-up animation.",
+  "brands": [
+    "kia",
+    "hyundai"
+  ],
+  "light": false,
+  "colors": {
+    "background": [
+      "#0B0D12",
+      "#0B0D12",
+      "#0B0D12",
+      "#0B0D12"
+    ],
+    "glow1": "#00000000",
+    "glow2": "#00000000",
+    "shade": "#6605080F",
+    "card": "#DD121720",
+    "subtext": "#C3CDDD",
+    "accent": "#E34A48"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "cards": "cards",
+  "boot_video": "boot.mp4",
+  "shutdown_video": null,
+  "github": "mj05271991-afk"
+}
