@@ -1,0 +1,31 @@
+{
+  "id": "pink",
+  "name": "Pink",
+  "author": "noeliacristina",
+  "github": "noeliacristina",
+  "version": "1.0",
+  "description": "Misty oil-painted wildflower meadow in dusty rose, cream and sage.",
+  "brands": [
+    "hyundai"
+  ],
+  "light": true,
+  "colors": {
+    "background": [
+      "#DCD5CA",
+      "#CFC6B8",
+      "#C4B9A9",
+      "#D8D0C4"
+    ],
+    "glow1": "#33EFE6D6",
+    "glow2": "#22B98287",
+    "shade": "#4DE9E2D6",
+    "card": "#B3F2DCDA",
+    "subtext": "#5E5148",
+    "accent": "#E37383"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": null,
+  "shutdown_video": null,
+  "font": null
+}
