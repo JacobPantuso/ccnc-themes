@@ -1,0 +1,31 @@
+{
+  "id": "bricks-ioniq6",
+  "name": "Bricks: Ioniq 6",
+  "author": "SuaveEV",
+  "github": "supersuave",
+  "version": "1.0",
+  "description": "Building brick inspired Ioniq 6 theme",
+  "brands": ["hyundai"],
+  "light": false,
+  "colors": {
+    "background": ["#090C18", "#10162B", "#1B2242", "#0D1122"],
+    "glow1": "#33FFB74D",
+    "glow2": "#2E6A5ACD",
+    "shade": "#B3090C18",
+    "card": "#8C161D36",
+    "subtext": "#C4CBE0",
+    "accent": "#FFB74D"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": "boot.mp4",
+  "shutdown_video": "shutdown.mp4",
+  "font": {
+      "name": "Exo 2",
+      "license": "OFL-1.1",
+      "license_file": "fonts/OFL.txt",
+      "regular": "fonts/Exo2-Regular.ttf",
+      "semibold": "fonts/Exo2-SemiBold.ttf",
+      "bold": "fonts/Exo2-Bold.ttf"
+    }
+}
