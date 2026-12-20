@@ -1,0 +1,31 @@
+{
+  "id": "retro-95",
+  "name": "Retro 95",
+  "author": "hwh950105",
+  "github": "hwh950105",
+  "version": "1.0",
+  "description": "Nineties desktop: teal backdrop, grey bevelled cards, navy accents.",
+  "brands": [
+    "hyundai",
+    "kia"
+  ],
+  "light": true,
+  "colors": {
+    "background": [
+      "#006868",
+      "#008484",
+      "#007878",
+      "#005E5E"
+    ],
+    "glow1": "#00000000",
+    "glow2": "#00000000",
+    "shade": "#26000000",
+    "card": "#F5C0C0C0",
+    "subtext": "#000000",
+    "accent": "#000080"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": null,
+  "shutdown_video": null
+}
