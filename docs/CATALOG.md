@@ -36,7 +36,7 @@
 | ID | `arctic-light` |
 | Style | Light |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/arctic-light](../packs/arctic-light) |
@@ -53,7 +53,7 @@
 | ID | `aurora` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/aurora](../packs/aurora) |
@@ -70,7 +70,7 @@
 | ID | `candy-cane-christmas` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/candy-cane-christmas](../packs/candy-cane-christmas) |
@@ -87,7 +87,7 @@
 | ID | `carbon-orange` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/carbon-orange](../packs/carbon-orange) |
@@ -104,7 +104,7 @@
 | ID | `deep-ocean` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/deep-ocean](../packs/deep-ocean) |
@@ -121,7 +121,7 @@
 | ID | `evergreen` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/evergreen](../packs/evergreen) |
@@ -138,7 +138,7 @@
 | ID | `hyundai-parametric` |
 | Style | Dark |
 | Cars | Hyundai |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/hyundai-parametric](../packs/hyundai-parametric) |
@@ -155,7 +155,7 @@
 | ID | `kia-midnight` |
 | Style | Dark |
 | Cars | Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/kia-midnight](../packs/kia-midnight) |
@@ -172,7 +172,7 @@
 | ID | `neon-drive` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/neon-drive](../packs/neon-drive) |
@@ -206,7 +206,7 @@
 | ID | `rose-gold` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/rose-gold](../packs/rose-gold) |
@@ -223,7 +223,7 @@
 | ID | `sandstone` |
 | Style | Light |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/sandstone](../packs/sandstone) |
@@ -240,7 +240,7 @@
 | ID | `shrek` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | custom icons |
 | Files | [packs/shrek](../packs/shrek) |
@@ -257,7 +257,7 @@
 | ID | `swamp-master` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/swamp-master](../packs/swamp-master) |
@@ -274,7 +274,7 @@
 | ID | `swamp-ogre` |
 | Style | Dark |
 | Cars | Hyundai + Kia |
-| Version | 1.0 |
+| Version | 1.1 |
 | Author | [Jacob Pantuso](https://github.com/JacobPantuso) |
 | Includes | startup video, custom icons |
 | Files | [packs/swamp-ogre](../packs/swamp-ogre) |
