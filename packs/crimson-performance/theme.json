@@ -17,6 +17,7 @@
     "accent": "#FF3045"
   },
   "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
   "boot_video": null,
   "shutdown_video": null,
   "font": null
