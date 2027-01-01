@@ -1,0 +1,32 @@
+{
+  "id": "genesis-g70-track",
+  "name": "Genesis G70 Track",
+  "author": "Infernosa",
+  "version": "2.0",
+  "description": "Graphite G70 in a night garage with amber lights and orange accents",
+  "brands": [
+    "hyundai",
+    "kia"
+  ],
+  "light": false,
+  "colors": {
+    "background": [
+      "#0A0A0B",
+      "#202226",
+      "#191513",
+      "#0B0908"
+    ],
+    "glow1": "#00000000",
+    "glow2": "#00000000",
+    "shade": "#68060402",
+    "card": "#B3101113",
+    "subtext": "#E1DFDB",
+    "accent": "#FF7226"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": null,
+  "shutdown_video": null,
+  "font": null,
+  "github": "Infernosa"
+}
