@@ -1,0 +1,24 @@
+{
+  "id": "emerald-titanium",
+  "name": "Emerald Titanium",
+  "author": "Tarun Vigneswaran",
+  "github": "tarun-vignes",
+  "version": "1.0",
+  "description": "Emerald reflections on dark metallic battery-cell panels.",
+  "brands": ["hyundai", "kia"],
+  "light": false,
+  "colors": {
+    "background": ["#021008", "#07311D", "#06190F", "#010B05"],
+    "glow1": "#1800A653",
+    "glow2": "#18007038",
+    "shade": "#99000603",
+    "card": "#C0072014",
+    "subtext": "#C4D9CD",
+    "accent": "#19D978"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": "boot.mp4",
+  "shutdown_video": null,
+  "font": null
+}
