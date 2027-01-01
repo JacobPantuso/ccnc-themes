@@ -1,0 +1,23 @@
+{
+  "id": "crimson-performance",
+  "name": "Crimson Performance",
+  "author": "Tarun Vigneswaran",
+  "github": "tarun-vignes",
+  "version": "1.0",
+  "description": "Crimson light and graphite textures for a refined performance look.",
+  "brands": ["hyundai"],
+  "light": false,
+  "colors": {
+    "background": ["#28060B", "#41080E", "#17171A", "#09090B"],
+    "glow1": "#20A60920",
+    "glow2": "#18090002",
+    "shade": "#99000000",
+    "card": "#B0202024",
+    "subtext": "#C4C4CC",
+    "accent": "#FF3045"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "boot_video": null,
+  "shutdown_video": null,
+  "font": null
+}
