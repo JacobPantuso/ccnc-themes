@@ -1,0 +1,24 @@
+{
+  "id": "bavarian-motorsport",
+  "name": "Bavarian Motorsport",
+  "author": "Tarun Vigneswaran",
+  "github": "tarun-vignes",
+  "version": "1.0",
+  "description": "Midnight navy with blue and red motorsport accents.",
+  "brands": ["hyundai", "kia"],
+  "light": false,
+  "colors": {
+    "background": ["#020C1B", "#071426", "#102B4C", "#030B19"],
+    "glow1": "#200A75C0",
+    "glow2": "#180F3E94",
+    "shade": "#99010A18",
+    "card": "#C007192F",
+    "subtext": "#C4D2E1",
+    "accent": "#12B9F2"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "icons": "icons",
+  "boot_video": "boot.mp4",
+  "shutdown_video": null,
+  "font": null
+}
